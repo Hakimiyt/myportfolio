@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Amirul</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="body3">
+    <!-- Header and navigation -->
+    <nav>
+        <img src="gambar/c8becc5c456eaa096fca22fb49ace7af.jpg" alt="logo" class="logo">
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links" id="nav-links">
+            <li><a class="link-1" href="index.html">HOME</a></li>
+            <li><a class="link-1" href="about.html">ABOUT</a></li>
+            <li><a class="link-1" href="services.html">SERVICES</a></li>
+            <li><a class="link-1" href="portfolio.html">PORTFOLIO</a></li>
+            <li><a class="link-1" href="contact.html">CONTACT</a></li>
+        </ul>
+    </nav>
+
+    <!-- Services header -->
+    <div class="services-header">
+        <h1>Services</h1>
+    </div>
+
+    <!-- Services grid -->
+    <div class="services-container">
+        <!-- Row 1 -->
+        <div class="service-card">
+            <div class="service-icon">
+                <img src="gambar/clock.png" alt="Website Development icon">
+            </div>
+            <h2>Website Development</h2>
+            <p>I create custom websites from scratch using modern technologies like HTML5, CSS3, JavaScript, and PHP. My development process focuses on creating clean, efficient code that ensures fast loading times and optimal performance.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">
+                <img src="gambar/stack.png" alt="Website Design icon">
+            </div>
+            <h2>Website Design</h2>
+            <p>I design visually appealing websites with user experience in mind. Every design is created to be both aesthetically pleasing and functional, ensuring visitors can easily navigate and find what they're looking for.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">
+                <img src="gambar/correct.png" alt="Website Deployment icon">
+            </div>
+            <h2>Website Deployment</h2>
+            <p>I handle all aspects of deployment to ensure your website goes live smoothly. This includes server configuration, domain setup, and ensuring your site is properly indexed by search engines for maximum visibility.</p>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="service-card">
+            <div class="service-icon">
+                <img src="gambar/search-interface-symbol.png" alt="SEO icon">
+            </div>
+            <h2>SEO</h2>
+            <p>I implement search engine optimization strategies to improve your site's visibility. This includes keyword research, metadata optimization, content structuring, and performance enhancements to help your site rank higher.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">
+                <img src="gambar/shield.png" alt="DevOps icon">
+            </div>
+            <h2>DevOps</h2>
+            <p>I streamline development operations by implementing CI/CD pipelines, automated testing, and infrastructure management. This ensures faster development cycles and more reliable deployments for your web projects.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">
+                <img src="gambar/spanner.png" alt="QA icon">
+            </div>
+            <h2>QA</h2>
+            <p>I provide thorough quality assurance testing to ensure your website functions flawlessly across all devices and browsers. This includes functional testing, performance testing, and user experience validation.</p>
+        </div>
+    </div>
+
+    <!-- JavaScript for mobile menu toggle -->
+    <script>
+        document.getElementById('mobile-menu').addEventListener('click', function() {
+            document.getElementById('nav-links').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

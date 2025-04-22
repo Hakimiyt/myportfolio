@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amirul - Professional Freelancer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="body1">
+    <!-- Header and navigation -->
+    <nav>
+        <img src="gambar/c8becc5c456eaa096fca22fb49ace7af.jpg" alt="logo" class="logo">
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links" id="nav-links">
+            <li><a class="link-1" href="index.html">HOME</a></li>
+            <li><a class="link-1" href="about.html">ABOUT</a></li>
+            <li><a class="link-1" href="services.html">SERVICES</a></li>
+            <li><a class="link-1" href="portfolio.html">PORTFOLIO</a></li>
+            <li><a class="link-1" href="contact.html">CONTACT</a></li>
+        </ul>
+    </nav>
+    
+    <!-- Main content -->
+    <div class="container">
+        <h1><strong>Hi, it's me Amirul</strong></h1>
+        <h4>I am professional freelancer in Malaysia</h4>
+    </div>
+
+    <!-- JavaScript for mobile menu toggle -->
+    <script>
+        document.getElementById('mobile-menu').addEventListener('click', function() {
+            document.getElementById('nav-links').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
