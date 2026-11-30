@@ -3,22 +3,297 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amirul - Professional Freelancer</title>
-    <meta name="description" content="Amirul - freelance web and mobile developer based in Malaysia.">
+    <title>Sortyxz Amirul - Freelance Web &amp; Mobile Developer</title>
+    <meta name="description" content="Sortyxz Amirul - freelance web and mobile developer in Malaysia. Websites, mobile apps (React Native), PHP backend and Figma design.">
+    <link rel="icon" type="image/webp" href="gambar/logo.webp">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="script.js" defer></script>
 </head>
-<body class="body1">
-    <div id="site-header"></div>
+<body>
+    <a class="skip-link" href="#home">Skip to content</a>
+
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+        <nav class="nav">
+            <a class="brand" href="#home">
+                <span class="logo" aria-label="Sortyxz Amirul">SA</span>
+                <span>Sortyxz Amirul</span>
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a class="link-1" href="#home">HOME</a></li>
+                <li><a class="link-1" href="#about">ABOUT</a></li>
+                <li><a class="link-1" href="#services">SERVICES</a></li>
+                <li><a class="link-1" href="#portfolio">PORTFOLIO</a></li>
+                <li><a class="link-1" href="#contact">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
 
     <main>
-        <div class="container">
-            <h1><strong>Hi, it's me Amirul</strong></h1>
-            <h4>I am professional freelancer in Malaysia</h4>
-        </div>
+        <!-- ===== Home ===== -->
+        <section id="home" class="hero">
+            <div class="hero-inner">
+                <div class="hero-text">
+                    <span class="pill">Freelance Web &amp; Mobile Developer</span>
+                    <h1>Hi, I'm <span class="accent">Sortyxz Amirul</span></h1>
+                    <p class="hero-desc">I build clean, fast and user-friendly websites and mobile apps for clients in Malaysia, from the first design in Figma to the finished product.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#portfolio">View My Work</a>
+                        <a class="btn btn-outline" href="#contact">Contact Me</a>
+                    </div>
+                </div>
+
+                <div class="code-card" aria-hidden="true">
+                    <div class="code-top"><span></span><span></span><span></span></div>
+<pre><code><span class="kw">const</span> sortyxzAmirul = {
+  <span class="key">role</span>: <span class="str">"Web &amp; Mobile Developer"</span>,
+  <span class="key">location</span>: <span class="str">"Malaysia"</span>,
+  <span class="key">stack</span>: [
+    <span class="str">"HTML"</span>, <span class="str">"CSS"</span>, <span class="str">"JavaScript"</span>,
+    <span class="str">"PHP"</span>, <span class="str">"React Native"</span>
+  ],
+  <span class="key">design</span>: <span class="str">"Figma"</span>,
+  <span class="key">openTo</span>: <span class="str">"Freelance projects"</span>
+};</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== About ===== -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-sub">A little about who I am and what I do.</p>
+
+                <div class="about-grid">
+                    <img class="about-photo" src="gambar/profile.webp" alt="Profile photo of Sortyxz Amirul" loading="lazy">
+
+                    <div class="about-body">
+                        <div class="card about-text">
+                            <p>I'm a web developer based in Malaysia. I work with both frontend and backend technologies, and I also build mobile apps with React Native.</p>
+                            <p>My journey in programming began when I was 18, tinkering with HTML and CSS to create simple websites. What started as curiosity quickly became a passion, and I went on to learn JavaScript, PHP and React Native. I'm constantly learning new technologies to improve my skills.</p>
+                            <p>When I'm not coding, I enjoy exploring UI/UX design and prototyping in Figma. I believe in creating web solutions that are not only visually appealing but also user-friendly, accessible and fast.</p>
+                        </div>
+
+                        <div class="info-grid">
+                            <ul class="card info">
+                                <li><span class="info-label">Name:</span> MUHAMMAD AMIRUL HAKIMI BIN MOHAMAD SUPIAN</li>
+                                <li><span class="info-label">Nickname:</span> Sortyxz</li>
+                                <li><span class="info-label">Age:</span> 21</li>
+                                <li><span class="info-label">Location:</span> Bangi, Selangor</li>
+                            </ul>
+                            <div class="card info skills-card">
+                                <h3>Skills</h3>
+                                <div class="skill">
+                                    <div class="skill-heading"><span>HTML &amp; CSS</span><span>90%</span></div>
+                                    <div class="skill-bar"><span style="width: 90%"></span></div>
+                                </div>
+                                <div class="skill">
+                                    <div class="skill-heading"><span>JavaScript</span><span>80%</span></div>
+                                    <div class="skill-bar"><span style="width: 80%"></span></div>
+                                </div>
+                                <div class="skill">
+                                    <div class="skill-heading"><span>PHP</span><span>75%</span></div>
+                                    <div class="skill-bar"><span style="width: 75%"></span></div>
+                                </div>
+                                <div class="skill">
+                                    <div class="skill-heading"><span>React Native</span><span>70%</span></div>
+                                    <div class="skill-bar"><span style="width: 70%"></span></div>
+                                </div>
+                                <div class="skill">
+                                    <div class="skill-heading"><span>Figma</span><span>85%</span></div>
+                                    <div class="skill-bar"><span style="width: 85%"></span></div>
+                                </div>
+                                <div class="skill">
+                                    <div class="skill-heading"><span>Git &amp; GitHub</span><span>75%</span></div>
+                                    <div class="skill-bar"><span style="width: 75%"></span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Services ===== -->
+        <section id="services" class="section">
+            <div class="container">
+                <span class="services-eyebrow"><i class="fa-solid fa-circle" aria-hidden="true"></i> What I Offer</span>
+                <h2 class="section-title">Professional Services</h2>
+                <p class="section-sub">Transforming ideas into digital experiences with creativity, purpose, and attention to detail.</p>
+
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-display" aria-hidden="true"></i></div>
+                        <h3>Website Development</h3>
+                        <p>I build your website like a digital storefront: attractive at the entrance, fast inside, and welcoming on every device.</p>
+                        <ul class="service-list">
+                            <li>Responsive Design</li>
+                            <li>Performance Optimized</li>
+                            <li>Modern Architecture</li>
+                            <li>Cross-Browser Compatible</li>
+                        </ul>
+                        <a class="service-link" href="#contact">Order Now <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon seo-icon"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></div>
+                        <h3>SEO Optimization</h3>
+                        <p>I make your website like a clear signpost, helping the right people discover your business among search results.</p>
+                        <ul class="service-list">
+                            <li>Keyword Research</li>
+                            <li>Technical SEO</li>
+                            <li>Content Strategy</li>
+                            <li>Analytics &amp; Reporting</li>
+                        </ul>
+                        <a class="service-link" href="#contact">Order Now <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon ui-icon"><i class="fa-solid fa-paintbrush" aria-hidden="true"></i></div>
+                        <h3>UI/UX Design</h3>
+                        <p>I design interfaces like a smooth journey, with every path easy to follow and every interaction made for people.</p>
+                        <ul class="service-list">
+                            <li>User Research</li>
+                            <li>Design Systems</li>
+                            <li>Prototyping</li>
+                            <li>Usability Testing</li>
+                        </ul>
+                        <a class="service-link" href="#contact">Order Now <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Portfolio ===== -->
+        <section id="portfolio" class="section">
+            <div class="container">
+                <h2 class="section-title">My Recent Portfolio</h2>
+                <p class="section-sub">A selection of my latest projects.</p>
+
+                <div class="card-grid">
+                    <a class="card project" href="https://www.figma.com/proto/CSo1z8oAbe6csOipj8FseF/HenzToys?node-id=7-296&amp;t=uFa1YsooKRjlsDUb-1" target="_blank" rel="noopener noreferrer">
+                        <img src="gambar/proj-henztoys.webp" alt="Henz Toys shop website design" loading="lazy">
+                        <div class="project-body">
+                            <h3>Kedai Henz Toys</h3>
+                            <span class="tag">Figma prototype</span>
+                            <p>A website concept for a toy shop, designed in Figma.</p>
+                        </div>
+                    </a>
+                    <a class="card project" href="https://www.figma.com/proto/qRhVQ5s0qXmeoKlaWNmyme/Sistem-CAFE-ILPKLS-Amirul-Hakimi-?node-id=41-283&amp;p=f&amp;t=FMx3KvvxRCNXsh6p-1&amp;scaling=scale-down&amp;content-scaling=responsive&amp;page-id=0%3A1" target="_blank" rel="noopener noreferrer">
+                        <img src="gambar/proj-ryoiki.webp" alt="Ryoiki Cafe system design" loading="lazy">
+                        <div class="project-body">
+                            <h3>Ryoiki Cafe</h3>
+                            <span class="tag">Figma prototype</span>
+                            <p>A cafe system concept for ILP, designed in Figma.</p>
+                        </div>
+                    </a>
+                    <a class="card project" href="https://www.figma.com/proto/ut9vd7qeOkq5MQA6p7WC5c/BentoExpressApp?node-id=13-99&p=f&t=8djk7oSzhhKFnAvk-1&scaling=scale-down&content-scaling=fixed&page-id=1%3A2&starting-point-node-id=13%3A99">
+                        <img src="gambar/proj-bento.png" alt="Bento Apps" loading="lazy">
+                        <div class="project-body">
+                            <h3>Bento Apps</h3>
+                            <span class="tag">Figma prototype</span>
+                            <p>A mobile food ordering and delivery app prototype with a clean interface, designed in Figma.</p>
+                        </div>
+                    </a>
+                    <a class="card project" href="https://www.figma.com/proto/iJkOQ2vXsFMw5oRH06t5AC/EinzToys?node-id=102-836&p=f&t=sVbGWLodjI0exkOk-1&scaling=scale-down&content-scaling=responsive&page-id=102%3A605">
+                        <img src="gambar/proj-henzapps.png" alt="EinzToys Apps" loading="lazy">
+                        <div class="project-body">
+                            <h3>EinzToys Apps</h3>
+                            <span class="tag">Figma prototype</span>
+                            <p>A playful mobile shopping app prototype for browsing and purchasing toys, crafted in Figma.</p>
+                        </div>
+                    </a>
+                    <a class="card project" href="https://www.figma.com/proto/pfTnkJ3tnIY5ruL1EbljNP/Moodify?node-id=10-722&t=zcYS0LCAmEsbhibU-1">
+                        <img src="gambar/proj-moodify.png" alt="Moodify Apps" loading="lazy">
+                        <div class="project-body">
+                            <h3>Moodify Apps</h3>
+                            <span class="tag">Figma prototype</span>
+                            <p>A mood tracking and daily wellness mobile app prototype designed to help users log emotions and build healthy habits in Figma.</p>
+                        </div>
+                    </a>
+                    <a class="card project" href="https://www.elite2b.com/hmei/" target="_blank" rel="noopener noreferrer">
+                        <img src="gambar/proj-healthierme.webp" alt="HealthierMe fitness app" loading="lazy">
+                        <div class="project-body">
+                            <h3>HealthierMe</h3>
+                            <span class="tag">Live project</span>
+                            <p>HMEI is a fitness app that helps users live a healthier and more active lifestyle.</p>
+                        </div>
+                    </a>
+                    <a class="card project" href="https://elite2b.com/karnival/" target="_blank" rel="noopener noreferrer">
+                        <img src="gambar/proj-ksdp.png" alt="Carnival" loading="lazy">
+                        <div class="project-body">
+                            <h3>KSDP - Karnival Sukan Dalaman Pelajar</h3>
+                            <span class="tag">Live project</span>
+                            <p>KSDP is an event portal designed to manage schedules, live scores, and updates for an internal student sports carnival.</p>
+                        </div>
+                    </a>
+                    <a class="card project" href="https://uatfitora.vercel.app/" target="_blank" rel="noopener noreferrer">
+                        <img src="gambar/proj-fitora.png" alt="Fitness" loading="lazy">
+                        <div class="project-body">
+                            <h3>Fitora - Fitness Integration, Tracking, Outreach & Real-time Activities</h3>
+                            <span class="tag">Live project</span>
+                            <p>An all-in-one fitness solution designed for real-time workout tracking, health integration, and community engagement.</p>
+                        </div>
+                    </a>
+                    <a class="card project" href="#" target="_blank" rel="noopener noreferrer">
+                        <img src="gambar/proj-saka.png" alt="Report Asset" loading="lazy">
+                        <div class="project-body">
+                            <h3>SAKA - Sistem Aduan Kerosakan Asset</h3>
+                            <span class="tag">Live project</span>
+                            <p>SAKA is an asset damage reporting system designed to streamline maintenance requests and tracking.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Contact ===== -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Contact Me</h2>
+                <p class="section-sub">Tell me about your project and I'll reply by email.</p>
+
+                <div class="contact-grid">
+                    <div class="card contact-form">
+                        <form id="contact-form" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label class="sr-only" for="name">Name</label>
+                                    <input type="text" class="form-control" id="name" name="name" placeholder="Name" autocomplete="name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="sr-only" for="email">Email</label>
+                                    <input type="email" class="form-control" id="email" name="email" placeholder="Email" autocomplete="email" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="sr-only" for="subject">Subject</label>
+                                <input type="text" class="form-control" id="subject" name="subject" placeholder="Subject (optional)">
+                            </div>
+                            <div class="form-group">
+                                <label class="sr-only" for="details">Project details</label>
+                                <textarea class="form-control" id="details" name="details" placeholder="Project Details" rows="6" required></textarea>
+                            </div>
+                            <button type="submit" class="btn-send"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Send via Email</button>
+                            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <div id="site-footer"></div>
+    <!-- ===== Footer ===== -->
+    <footer class="site-footer">
+        <div class="social">
+            <a href="https://x.com/4amirulhakimi" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><i class="fa-brands fa-twitter"></i></a>
+            <a href="https://www.youtube.com/@hakimizx1978" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://github.com/Hakimiyt" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+        <p class="copyright">&copy; <span id="year">2026</span> Sortyxz Amirul. All rights reserved.</p>
+    </footer>
 </body>
 </html>

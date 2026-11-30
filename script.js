@@ -1,58 +1,61 @@
 /* ===== Setting ===== */
-// Tukar kepada nombor WhatsApp awak: kod negara + nombor, tanpa "+", tanpa jarak/sengkang.
-// Contoh: 60123456789  (Malaysia: 60 + nombor tanpa 0 di depan)
-const WHATSAPP_NUMBER = "60123456789";
+const CONTACT_EMAIL = "xhakimiytz@gmail.com";
 
-/* ===== Muat header & footer yang dikongsi ===== */
-async function loadPart(id, file) {
-    const el = document.getElementById(id);
-    if (!el) return false;
-    try {
-        const res = await fetch(file);
-        if (!res.ok) throw new Error(res.status + " " + res.statusText);
-        el.innerHTML = await res.text();
-        return true;
-    } catch (err) {
-        console.error("Gagal muat " + file + ":", err);
-        el.innerHTML =
-            '<p class="load-error">Could not load ' + file +
-            '. Run the site with a local server (e.g. VS Code Live Server) or deploy it.</p>';
-        return false;
-    }
-}
-
-// "/about.html", "/about" dan "about.html" dianggap sama (Netlify guna pretty URLs)
-const pageName = (path) => {
-    const last = path.split("/").pop().replace(/\.html$/, "");
-    return last === "" ? "index" : last;
-};
-
-/* ===== Menu hamburger + tanda halaman semasa ===== */
-function initNav() {
+/* ===== Menu hamburger ===== */
+function initMenu() {
     const toggle = document.querySelector(".menu-toggle");
     const links = document.querySelector(".nav-links");
     if (!toggle || !links) return;
 
-    toggle.addEventListener("click", () => {
-        const isOpen = links.classList.toggle("active");
-        toggle.setAttribute("aria-expanded", String(isOpen));
-    });
+    const setOpen = (open) => {
+        links.classList.toggle("active", open);
+        toggle.setAttribute("aria-expanded", String(open));
+    };
 
-    const current = pageName(location.pathname);
-    links.querySelectorAll("a").forEach((a) => {
-        if (pageName(new URL(a.getAttribute("href"), location.href).pathname) === current) {
-            a.setAttribute("aria-current", "page");
-        }
+    toggle.addEventListener("click", () => setOpen(!links.classList.contains("active")));
+
+    // Tutup menu bila pilih satu bahagian (telefon)
+    links.addEventListener("click", (e) => {
+        if (e.target.closest("a")) setOpen(false);
     });
 }
 
+/* ===== Tandakan bahagian yang sedang dilihat dalam menu ===== */
+function initActiveSection() {
+    const navLinks = [...document.querySelectorAll('.nav-links a[href^="#"]')];
+    const sections = navLinks
+        .map((a) => document.querySelector(a.getAttribute("href")))
+        .filter(Boolean);
+    if (!("IntersectionObserver" in window) || sections.length === 0) return;
+
+    const setActive = (id) => {
+        navLinks.forEach((a) => {
+            const isActive = a.getAttribute("href") === "#" + id;
+            a.classList.toggle("active", isActive);
+            if (isActive) a.setAttribute("aria-current", "true");
+            else a.removeAttribute("aria-current");
+        });
+    };
+
+    // Bahagian yang melintasi garisan tengah skrin dianggap aktif
+    const observer = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) setActive(entry.target.id);
+            });
+        },
+        { rootMargin: "-45% 0px -50% 0px" }
+    );
+    sections.forEach((s) => observer.observe(s));
+}
+
 /* ===== Tahun di footer ===== */
-function initFooter() {
+function initYear() {
     const year = document.getElementById("year");
     if (year) year.textContent = new Date().getFullYear();
 }
 
-/* ===== Borang contact -> WhatsApp (contact.html sahaja) ===== */
+/* ===== Borang contact -> Email ===== */
 function initContactForm() {
     const form = document.getElementById("contact-form");
     if (!form) return;
@@ -89,41 +92,22 @@ function initContactForm() {
             form.elements["details"].focus();
             return;
         }
-        if (WHATSAPP_NUMBER === "60123456789") {
-            showStatus("WhatsApp number is not set yet. Edit WHATSAPP_NUMBER in script.js.", "error");
-            return;
-        }
-
-        const lines = ["Hello Amirul,", "", "Name: " + name, "Email: " + email];
+        const lines = ["Hello Sortyxz Amirul,", "", "Name: " + name, "Email: " + email];
         if (subject) lines.push("Subject: " + subject);
         lines.push("", "Project details:", details);
 
-        const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(lines.join("\n"));
+        const mailSubject = subject || "Portfolio Project Enquiry";
+        const mailUrl = "mailto:" + CONTACT_EMAIL
+            + "?subject=" + encodeURIComponent(mailSubject)
+            + "&body=" + encodeURIComponent(lines.join("\n"));
 
-        window.open(url, "_blank", "noopener,noreferrer");
-
-        // Pautan sandaran jika pop-up disekat oleh browser
-        status.className = "form-status ok";
-        status.textContent = "Opening WhatsApp... If nothing happens, ";
-        const fallback = document.createElement("a");
-        fallback.href = url;
-        fallback.target = "_blank";
-        fallback.rel = "noopener noreferrer";
-        fallback.textContent = "click here";
-        status.appendChild(fallback);
-        status.appendChild(document.createTextNode("."));
+        window.location.href = mailUrl;
+        showStatus("Opening your email app...", "ok");
     });
 }
 
 /* ===== Mula ===== */
-(async () => {
-    initContactForm(); // borang sudah ada dalam halaman, tak perlu tunggu fetch
-
-    await Promise.all([
-        loadPart("site-header", "header.html"),
-        loadPart("site-footer", "footer.html"),
-    ]);
-
-    initNav();    // mesti selepas header dimuat
-    initFooter(); // mesti selepas footer dimuat
-})();
+initMenu();
+initActiveSection();
+initYear();
+initContactForm();

@@ -1,22 +1,19 @@
 # My Portfolio
 
-Personal portfolio website by Amirul (HTML, CSS, JavaScript).
+One-page portfolio website by Sortyxz Amirul (HTML, CSS, JavaScript).
 
 ## Structure
-- `index.html`, `about.html`, `services.html`, `portfolio.html`, `contact.html` - pages
-- `header.html` - navigation bar shared by all pages (edit the menu here only)
-- `footer.html` - footer shared by all pages
-- `script.js` - loads header/footer, mobile menu, contact form
-- `style.css` - all styles
+- `index.html` - the whole website (Home, About, Services, Portfolio, Contact)
+- `style.css` - all styles (sections are marked with comments)
+- `script.js` - mobile menu, active menu link, footer year, contact form
+- `gambar/` - images (WebP)
 
 ## Setup
 Open `script.js` and change `WHATSAPP_NUMBER` to your own number
 (country code + number, no `+`, e.g. `60123456789`).
 
 ## Run locally
-The header and footer are loaded with `fetch`, so opening `index.html` by
-double-click will NOT work. Use a local server, for example the
-VS Code "Live Server" extension (right-click `index.html` > Open with Live Server).
+Just open `index.html` in a browser. No server needed.
 
 ## Deploy
 Works on Netlify and GitHub Pages (static hosting, no build step needed).
