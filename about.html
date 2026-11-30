@@ -4,66 +4,50 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Amirul - Professional Freelancer</title>
+    <meta name="description" content="About Amirul - web and mobile developer working with HTML, CSS, JavaScript, PHP and React Native.">
     <link rel="stylesheet" href="style.css">
-    <!-- Font Awesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="script.js" defer></script>
 </head>
 <body class="body2">
-    <!-- Header and navigation -->
-    <nav>
-        <img src="gambar/c8becc5c456eaa096fca22fb49ace7af.jpg" alt="logo" class="logo">
-        <div class="menu-toggle" id="mobile-menu">
-            <i class="fas fa-bars"></i>
-        </div>
-        <ul class="nav-links" id="nav-links">
-            <li><a class="link-1" href="index.html">HOME</a></li>
-            <li><a class="link-1" href="about.html">ABOUT</a></li>
-            <li><a class="link-1" href="services.html">SERVICES</a></li>
-            <li><a class="link-1" href="portfolio.html">PORTFOLIO</a></li>
-            <li><a class="link-1" href="contact.html">CONTACT</a></li>
-        </ul>
-    </nav>
+    <div id="site-header"></div>
 
-    <div class="about-container">
-        <!-- About header -->
-        <h1 class="abt1">About Me</h1>
-        
-        <!-- About content -->
-        <div class="about-content">
-            <div class="about-text">
-                <p>I'm a passionate web developer and programmer based in Malaysia. With a strong foundation in both frontend and backend technologies.</p>
-            </div>
-            
-            <div class="profile-section">
-                <img class="muka1" src="gambar/IMG_20250213_192132.jpg" alt="Profile Photo">
-            </div>
-            
-            <!-- Skills and personal info -->
-            <div class="list1">
-                <ul class="personal-info">
-                    <li><span class="info-label">Name:</span><b>MUHAMMAD AMIRUL HAKIMI BIN MOAHAMAD SUPIAN</li>
-                    <li><span class="info-label">Nickname:</span> Sortyxz</li>
-                    <li><span class="info-label">Age:</span> 20</li>
-                    <li><span class="info-label">Location:</span>Bangi, Selangor</li>
-                </ul>
-                <ul class="skills-info">
-                    <li><span class="info-label">Expertise:</span> Web Development</li>
-                    <li><span class="info-label">Languages:</span> HTML, CSS, PHP</li></b>
-                </ul>
-            </div>
-            
-            <div class="about-text">
-                <p>My journey in programming began when I was 18, tinkering with HTML and CSS to create simple websites. What started as curiosity quickly evolved into passion as I expanded my skillset to include  PHP. I'm constantly learning new technologies and methodologies to stay at the forefront of web development.</p>
-                <p>When I'm not coding, you can find me exploring UI/UX design concepts, contributing to open-source projects, and mentoring aspiring developers. I believe in creating web solutions that are not only visually appealing but also user-friendly, accessible, and performance-optimized.</p>
+    <main>
+        <div class="about-container">
+            <h1 class="abt1">About Me</h1>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a web developer based in Malaysia. I work with both frontend and backend technologies, and I also build mobile apps with React Native.</p>
+                </div>
+
+                <div class="profile-section">
+                    <img class="muka1" src="gambar/profile.webp" alt="Profile photo of Amirul">
+                </div>
+
+                <div class="list1">
+                    <ul class="personal-info">
+                        <li><span class="info-label">Name:</span> MUHAMMAD AMIRUL HAKIMI BIN MOAHAMAD SUPIAN</li>
+                        <li><span class="info-label">Nickname:</span> Sortyxz</li>
+                        <li><span class="info-label">Age:</span> 20</li>
+                        <li><span class="info-label">Location:</span> Bangi, Selangor</li>
+                    </ul>
+                    <ul class="skills-info">
+                        <li><span class="info-label">Expertise:</span> Web &amp; Mobile Development</li>
+                        <li><span class="info-label">Languages:</span> HTML, CSS, JavaScript, PHP</li>
+                        <li><span class="info-label">Mobile:</span> React Native</li>
+                        <li><span class="info-label">Tools:</span> Figma, Git &amp; GitHub</li>
+                    </ul>
+                </div>
+
+                <div class="about-text">
+                    <p>My journey in programming began when I was 18, tinkering with HTML and CSS to create simple websites. What started as curiosity quickly became a passion, and I went on to learn JavaScript, PHP and React Native. I'm constantly learning new technologies to improve my skills.</p>
+                    <p>When I'm not coding, I enjoy exploring UI/UX design and prototyping in Figma. I believe in creating web solutions that are not only visually appealing but also user-friendly, accessible and fast.</p>
+                </div>
             </div>
         </div>
-    </div>
+    </main>
 
-    <!-- JavaScript for mobile menu toggle -->
-    <script>
-        document.getElementById('mobile-menu').addEventListener('click', function() {
-            document.getElementById('nav-links').classList.toggle('active');
-        });
-    </script>
+    <div id="site-footer"></div>
 </body>
 </html>

@@ -4,89 +4,70 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Services - Amirul</title>
+    <meta name="description" content="Services by Amirul: website development, design, mobile apps, backend, deployment and basic SEO.">
     <link rel="stylesheet" href="style.css">
-    <!-- Font Awesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="script.js" defer></script>
 </head>
 <body class="body3">
-    <!-- Header and navigation -->
-    <nav>
-        <img src="gambar/c8becc5c456eaa096fca22fb49ace7af.jpg" alt="logo" class="logo">
-        <div class="menu-toggle" id="mobile-menu">
-            <i class="fas fa-bars"></i>
+    <div id="site-header"></div>
+
+    <main>
+        <div class="services-header">
+            <h1>Services</h1>
         </div>
-        <ul class="nav-links" id="nav-links">
-            <li><a class="link-1" href="index.html">HOME</a></li>
-            <li><a class="link-1" href="about.html">ABOUT</a></li>
-            <li><a class="link-1" href="services.html">SERVICES</a></li>
-            <li><a class="link-1" href="portfolio.html">PORTFOLIO</a></li>
-            <li><a class="link-1" href="contact.html">CONTACT</a></li>
-        </ul>
-    </nav>
 
-    <!-- Services header -->
-    <div class="services-header">
-        <h1>Services</h1>
-    </div>
-
-    <!-- Services grid -->
-    <div class="services-container">
-        <!-- Row 1 -->
-        <div class="service-card">
-            <div class="service-icon">
-                <img src="gambar/clock.png" alt="Website Development icon">
+        <div class="services-container">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-code" aria-hidden="true"></i>
+                </div>
+                <h2>Website Development</h2>
+                <p>I build custom websites from scratch using HTML5, CSS3, JavaScript and PHP. I focus on clean, efficient code that loads fast and works well on every device.</p>
             </div>
-            <h2>Website Development</h2>
-            <p>I create custom websites from scratch using modern technologies like HTML5, CSS3, JavaScript, and PHP. My development process focuses on creating clean, efficient code that ensures fast loading times and optimal performance.</p>
-        </div>
 
-        <div class="service-card">
-            <div class="service-icon">
-                <img src="gambar/stack.png" alt="Website Design icon">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-pen-ruler" aria-hidden="true"></i>
+                </div>
+                <h2>Website Design</h2>
+                <p>I design websites with the user experience in mind, starting with prototypes in Figma. Every design aims to be good-looking, functional and easy to navigate.</p>
             </div>
-            <h2>Website Design</h2>
-            <p>I design visually appealing websites with user experience in mind. Every design is created to be both aesthetically pleasing and functional, ensuring visitors can easily navigate and find what they're looking for.</p>
-        </div>
 
-        <div class="service-card">
-            <div class="service-icon">
-                <img src="gambar/correct.png" alt="Website Deployment icon">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i>
+                </div>
+                <h2>Mobile App Development</h2>
+                <p>I build mobile apps with React Native, so one codebase can run on both Android and iOS.</p>
             </div>
-            <h2>Website Deployment</h2>
-            <p>I handle all aspects of deployment to ensure your website goes live smoothly. This includes server configuration, domain setup, and ensuring your site is properly indexed by search engines for maximum visibility.</p>
-        </div>
 
-        <!-- Row 2 -->
-        <div class="service-card">
-            <div class="service-icon">
-                <img src="gambar/search-interface-symbol.png" alt="SEO icon">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-server" aria-hidden="true"></i>
+                </div>
+                <h2>Backend Development</h2>
+                <p>I handle the server side of your project with PHP, such as processing forms and user input, so your website does more than just display pages.</p>
             </div>
-            <h2>SEO</h2>
-            <p>I implement search engine optimization strategies to improve your site's visibility. This includes keyword research, metadata optimization, content structuring, and performance enhancements to help your site rank higher.</p>
-        </div>
 
-        <div class="service-card">
-            <div class="service-icon">
-                <img src="gambar/shield.png" alt="DevOps icon">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-rocket" aria-hidden="true"></i>
+                </div>
+                <h2>Website Deployment</h2>
+                <p>I help take your website live, including hosting and domain setup, so it is online and ready for your visitors.</p>
             </div>
-            <h2>DevOps</h2>
-            <p>I streamline development operations by implementing CI/CD pipelines, automated testing, and infrastructure management. This ensures faster development cycles and more reliable deployments for your web projects.</p>
-        </div>
 
-        <div class="service-card">
-            <div class="service-icon">
-                <img src="gambar/spanner.png" alt="QA icon">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                </div>
+                <h2>Basic SEO</h2>
+                <p>I apply basic search engine optimization, such as proper page titles, meta descriptions, clean page structure and fast loading, to help people find your site.</p>
             </div>
-            <h2>QA</h2>
-            <p>I provide thorough quality assurance testing to ensure your website functions flawlessly across all devices and browsers. This includes functional testing, performance testing, and user experience validation.</p>
         </div>
-    </div>
+    </main>
 
-    <!-- JavaScript for mobile menu toggle -->
-    <script>
-        document.getElementById('mobile-menu').addEventListener('click', function() {
-            document.getElementById('nav-links').classList.toggle('active');
-        });
-    </script>
+    <div id="site-footer"></div>
 </body>
 </html>
