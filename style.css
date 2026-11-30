@@ -364,6 +364,7 @@ img {
 }
 
 .about-text p + p {
+    text-align: justify;
     margin-top: 14px;
 }
 

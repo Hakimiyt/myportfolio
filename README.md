@@ -9,7 +9,8 @@ One-page portfolio website by Sortyxz Amirul (HTML, CSS, JavaScript).
 - `gambar/` - images (WebP)
 
 ## Setup
-Open `script.js` and change `WHATSAPP_NUMBER` to your own number
+The Services “Order Now” links open WhatsApp with a pre-filled message.
+Update the phone number in those links in `index.html` if it changes
 (country code + number, no `+`, e.g. `60123456789`).
 
 ## Run locally
