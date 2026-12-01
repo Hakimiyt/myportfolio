@@ -55,6 +55,43 @@ function initYear() {
     if (year) year.textContent = new Date().getFullYear();
 }
 
+/* ===== Animated hero role ===== */
+function initRoleAnimation() {
+    const role = document.getElementById("animated-role");
+    if (!role || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    const roles = [
+        "Web Developer",
+        "Mobile App Developer",
+        "UI/UX Designer",
+        "PHP Backend Developer",
+        "React Native Developer"
+    ];
+    let roleIndex = 0;
+    let characterIndex = roles[roleIndex].length;
+    let deleting = true;
+
+    const typeNextCharacter = () => {
+        const currentRole = roles[roleIndex];
+        characterIndex += deleting ? -1 : 1;
+        role.textContent = currentRole.slice(0, characterIndex);
+
+        let delay = deleting ? 45 : 75;
+        if (characterIndex === 0) {
+            deleting = false;
+            roleIndex = (roleIndex + 1) % roles.length;
+            delay = 250;
+        } else if (characterIndex === currentRole.length) {
+            deleting = true;
+            delay = 1500;
+        }
+
+        window.setTimeout(typeNextCharacter, delay);
+    };
+
+    window.setTimeout(typeNextCharacter, 1500);
+}
+
 /* ===== Borang contact -> Email ===== */
 function initContactForm() {
     const form = document.getElementById("contact-form");
@@ -110,4 +147,5 @@ function initContactForm() {
 initMenu();
 initActiveSection();
 initYear();
+initRoleAnimation();
 initContactForm();
