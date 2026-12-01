@@ -198,77 +198,106 @@
                 <h2 class="section-title">My Recent Portfolio</h2>
                 <p class="section-sub">A selection of my latest projects.</p>
 
+                <div class="portfolio-filters" role="group" aria-label="Filter projects by category">
+                    <button class="portfolio-filter is-active" type="button" data-filter="all" aria-pressed="true">All Projects</button>
+                    <button class="portfolio-filter" type="button" data-filter="figma-design" aria-pressed="false">Figma Design</button>
+                    <button class="portfolio-filter" type="button" data-filter="web-design" aria-pressed="false">Web Design</button>
+                    <button class="portfolio-filter" type="button" data-filter="mobile-app" aria-pressed="false">Mobile App</button>
+                    <button class="portfolio-filter" type="button" data-filter="api-integration" aria-pressed="false">API Integration</button>
+                    <button class="portfolio-filter" type="button" data-filter="web-development" aria-pressed="false">Web Development</button>
+                    <button class="portfolio-filter" type="button" data-filter="live-project" aria-pressed="false">Live Projects</button>
+                </div>
+                <p class="sr-only" id="portfolio-status" role="status" aria-live="polite"></p>
+
                 <div class="card-grid">
-                    <a class="card project" href="https://www.figma.com/proto/CSo1z8oAbe6csOipj8FseF/HenzToys?node-id=7-296&amp;t=uFa1YsooKRjlsDUb-1" target="_blank" rel="noopener noreferrer">
+                    <a class="card project" data-categories="figma-design web-design" href="https://www.figma.com/proto/CSo1z8oAbe6csOipj8FseF/HenzToys?node-id=7-296&amp;t=uFa1YsooKRjlsDUb-1" target="_blank" rel="noopener noreferrer">
                         <img src="gambar/proj-henztoys.webp" alt="Henz Toys shop website design" loading="lazy">
                         <div class="project-body">
                             <h3>Kedai Henz Toys</h3>
                             <span class="tag">Figma prototype</span>
+                            <div class="project-categories"><span>Figma Design</span><span>Web Design</span></div>
                             <p>A website concept for a toy shop, designed in Figma.</p>
                         </div>
                     </a>
-                    <a class="card project" href="https://www.figma.com/proto/qRhVQ5s0qXmeoKlaWNmyme/Sistem-CAFE-ILPKLS-Amirul-Hakimi-?node-id=41-283&amp;p=f&amp;t=FMx3KvvxRCNXsh6p-1&amp;scaling=scale-down&amp;content-scaling=responsive&amp;page-id=0%3A1" target="_blank" rel="noopener noreferrer">
+                    <a class="card project" data-categories="figma-design web-design" href="https://www.figma.com/proto/qRhVQ5s0qXmeoKlaWNmyme/Sistem-CAFE-ILPKLS-Amirul-Hakimi-?node-id=41-283&amp;p=f&amp;t=FMx3KvvxRCNXsh6p-1&amp;scaling=scale-down&amp;content-scaling=responsive&amp;page-id=0%3A1" target="_blank" rel="noopener noreferrer">
                         <img src="gambar/proj-ryoiki.webp" alt="Ryoiki Cafe system design" loading="lazy">
                         <div class="project-body">
                             <h3>Ryoiki Cafe</h3>
                             <span class="tag">Figma prototype</span>
+                            <div class="project-categories"><span>Figma Design</span><span>Web Design</span></div>
                             <p>A cafe system concept for ILP, designed in Figma.</p>
                         </div>
                     </a>
-                    <a class="card project" href="https://www.figma.com/proto/ut9vd7qeOkq5MQA6p7WC5c/BentoExpressApp?node-id=13-99&p=f&t=8djk7oSzhhKFnAvk-1&scaling=scale-down&content-scaling=fixed&page-id=1%3A2&starting-point-node-id=13%3A99">
+                    <a class="card project" data-categories="figma-design mobile-app" href="https://www.figma.com/proto/ut9vd7qeOkq5MQA6p7WC5c/BentoExpressApp?node-id=13-99&amp;p=f&amp;t=8djk7oSzhhKFnAvk-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=1%3A2&amp;starting-point-node-id=13%3A99">
                         <img src="gambar/proj-bento.png" alt="Bento Apps" loading="lazy">
                         <div class="project-body">
                             <h3>Bento Apps</h3>
                             <span class="tag">Figma prototype</span>
+                            <div class="project-categories"><span>Figma Design</span><span>Mobile App</span></div>
                             <p>A mobile food ordering and delivery app prototype with a clean interface, designed in Figma.</p>
                         </div>
                     </a>
-                    <a class="card project" href="https://www.figma.com/proto/iJkOQ2vXsFMw5oRH06t5AC/EinzToys?node-id=102-836&p=f&t=sVbGWLodjI0exkOk-1&scaling=scale-down&content-scaling=responsive&page-id=102%3A605">
+                    <a class="card project" data-categories="figma-design mobile-app" href="https://www.figma.com/proto/iJkOQ2vXsFMw5oRH06t5AC/EinzToys?node-id=102-836&amp;p=f&amp;t=sVbGWLodjI0exkOk-1&amp;scaling=scale-down&amp;content-scaling=responsive&amp;page-id=102%3A605">
                         <img src="gambar/proj-henzapps.png" alt="EinzToys Apps" loading="lazy">
                         <div class="project-body">
                             <h3>EinzToys Apps</h3>
                             <span class="tag">Figma prototype</span>
+                            <div class="project-categories"><span>Figma Design</span><span>Mobile App</span></div>
                             <p>A playful mobile shopping app prototype for browsing and purchasing toys, crafted in Figma.</p>
                         </div>
                     </a>
-                    <a class="card project" href="https://www.figma.com/proto/pfTnkJ3tnIY5ruL1EbljNP/Moodify?node-id=10-722&t=zcYS0LCAmEsbhibU-1">
+                    <a class="card project" data-categories="figma-design mobile-app" href="https://www.figma.com/proto/pfTnkJ3tnIY5ruL1EbljNP/Moodify?node-id=10-722&amp;t=zcYS0LCAmEsbhibU-1">
                         <img src="gambar/proj-moodify.png" alt="Moodify Apps" loading="lazy">
                         <div class="project-body">
                             <h3>Moodify Apps</h3>
                             <span class="tag">Figma prototype</span>
+                            <div class="project-categories"><span>Figma Design</span><span>Mobile App</span></div>
                             <p>A mood tracking and daily wellness mobile app prototype designed to help users log emotions and build healthy habits in Figma.</p>
                         </div>
                     </a>
-                    <a class="card project" href="https://www.elite2b.com/hmei/" target="_blank" rel="noopener noreferrer">
+                    <a class="card project" data-categories="mobile-app live-project" href="https://www.elite2b.com/hmei/" target="_blank" rel="noopener noreferrer">
                         <img src="gambar/proj-healthierme.webp" alt="HealthierMe fitness app" loading="lazy">
                         <div class="project-body">
                             <h3>HealthierMe</h3>
                             <span class="tag">Live project</span>
+                            <div class="project-categories"><span>Mobile App</span><span>Live Project</span></div>
                             <p>HMEI is a fitness app that helps users live a healthier and more active lifestyle.</p>
                         </div>
                     </a>
-                    <a class="card project" href="https://elite2b.com/karnival/" target="_blank" rel="noopener noreferrer">
+                    <a class="card project" data-categories="web-development live-project" href="https://elite2b.com/karnival/" target="_blank" rel="noopener noreferrer">
                         <img src="gambar/proj-ksdp.png" alt="Carnival" loading="lazy">
                         <div class="project-body">
                             <h3>KSDP - Karnival Sukan Dalaman Pelajar</h3>
                             <span class="tag">Live project</span>
+                            <div class="project-categories"><span>Web Development</span><span>Live Project</span></div>
                             <p>KSDP is an event portal designed to manage schedules, live scores, and updates for an internal student sports carnival.</p>
                         </div>
                     </a>
-                    <a class="card project" href="https://uatfitora.vercel.app/" target="_blank" rel="noopener noreferrer">
+                    <a class="card project" data-categories="mobile-app api-integration live-project" href="https://uatfitora.vercel.app/" target="_blank" rel="noopener noreferrer">
                         <img src="gambar/proj-fitora.png" alt="Fitness" loading="lazy">
                         <div class="project-body">
                             <h3>Fitora - Fitness Integration, Tracking, Outreach & Real-time Activities</h3>
                             <span class="tag">Live project</span>
+                            <div class="project-categories"><span>Mobile App</span><span>API Integration</span><span>Live Project</span></div>
                             <p>An all-in-one fitness solution designed for real-time workout tracking, health integration, and community engagement.</p>
                         </div>
                     </a>
-                    <a class="card project" href="#" target="_blank" rel="noopener noreferrer">
+                    <a class="card project" data-categories="web-development live-project" href="#" target="_blank" rel="noopener noreferrer">
                         <img src="gambar/proj-saka.png" alt="Report Asset" loading="lazy">
                         <div class="project-body">
                             <h3>SAKA - Sistem Aduan Kerosakan Asset</h3>
                             <span class="tag">Live project</span>
+                            <div class="project-categories"><span>Web Development</span><span>Live Project</span></div>
                             <p>SAKA is an asset damage reporting system designed to streamline maintenance requests and tracking.</p>
+                        </div>
+                    </a>
+                    <a class="card project" data-categories="api-integration live-project" href="https://amirul-movie-finder.netlify.app/" target="_blank" rel="noopener noreferrer">
+                        <img src="gambar/proj-mf.png" alt="Report Asset" loading="lazy">
+                        <div class="project-body">
+                            <h3>Movie Finder</h3>
+                            <span class="tag">Live project</span>
+                            <div class="project-categories"><span>API Integration</span><span>Live Project</span></div>
+                            <p>A simple movie discovery app that helps users find movies based on their preferences.</p>
                         </div>
                     </a>
                 </div>

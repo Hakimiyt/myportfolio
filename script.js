@@ -92,6 +92,40 @@ function initRoleAnimation() {
     window.setTimeout(typeNextCharacter, 1500);
 }
 
+/* ===== Portfolio category filters ===== */
+function initPortfolioFilters() {
+    const filterGroup = document.querySelector(".portfolio-filters");
+    const projects = [...document.querySelectorAll(".project[data-categories]")];
+    const status = document.getElementById("portfolio-status");
+    if (!filterGroup || projects.length === 0 || !status) return;
+
+    const filters = [...filterGroup.querySelectorAll("[data-filter]")];
+    filterGroup.addEventListener("click", (event) => {
+        const selectedFilter = event.target.closest("[data-filter]");
+        if (!selectedFilter) return;
+
+        const category = selectedFilter.dataset.filter;
+        filters.forEach((filter) => {
+            const isActive = filter === selectedFilter;
+            filter.classList.toggle("is-active", isActive);
+            filter.setAttribute("aria-pressed", String(isActive));
+        });
+
+        let visibleCount = 0;
+        projects.forEach((project) => {
+            const categories = project.dataset.categories.split(/\s+/);
+            const isVisible = category === "all" || categories.includes(category);
+            project.hidden = !isVisible;
+            if (isVisible) visibleCount += 1;
+        });
+
+        const categoryName = selectedFilter.textContent.trim();
+        status.textContent = category === "all"
+            ? `Showing all ${visibleCount} projects.`
+            : `Showing ${visibleCount} projects in the ${categoryName} category.`;
+    });
+}
+
 /* ===== Borang contact -> Email ===== */
 function initContactForm() {
     const form = document.getElementById("contact-form");
@@ -148,4 +182,5 @@ initMenu();
 initActiveSection();
 initYear();
 initRoleAnimation();
+initPortfolioFilters();
 initContactForm();
